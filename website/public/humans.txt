@@ -16,6 +16,6 @@
 
 # SITE
 
-    Last update: 06/10/2026
-    Technologies/Tools:
+    Last update: 08/31/2026
+    Technologies/Tools used to make this:
       - React + Vite, TypeScript, Tailwind CSS, shadcn/ui, Framer Motion

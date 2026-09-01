@@ -7,7 +7,7 @@ export default function About() {
         <div className="grid grid-cols-1 md:grid-cols-5 gap-8 text-[#D1DEDE]">
           <div className="md:col-span-4 space-y-6">
             <p className="text-lg">
-              I'm currently pursuing a Bachelor's degree in <strong>Computer Science</strong> at the{" "}
+              I'm currently in my final year of pursuing a Bachelor's degree in <strong>Computer Science</strong> at the{" "}
               <a
                 href="https://www.gatech.edu"
                 target="_blank"
