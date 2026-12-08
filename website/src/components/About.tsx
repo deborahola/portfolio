@@ -16,7 +16,7 @@ export default function About() {
               >
                 Georgia Institute of Technology
               </a>
-              . I have a strong interest in <strong>software development</strong>, with experience building interactive and user-centered applications.
+              , graduating in December 2026. I have a strong interest in <strong>software development</strong>, with experience building interactive and user-centered applications.
             </p>
             <p className="text-lg">
               Working closely with designers, researchers, product managers, and engineers has shown me the immense value of collaboration in 

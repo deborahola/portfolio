@@ -31,9 +31,9 @@ const experiencesData: Experience[] = [
     endDate: "Dec 2026",
     majorDesc: "Front-End Platform Team",
     minorDescs: [
-      "Fall 2026 — Building frontend platform tooling & reusable systems that help development teams ship consistent, scalable experiences across 1Password's cybersecurity products.",
+      "Fall 2026 — Building platform tooling & reusable systems that help 1Password's development teams ship consistent, scalable experiences across its cybersecurity products.",
     ],
-    skills: ["JavaScript", "TypeScript", "React", "GraphQL", "AWS", "CI/CD"],
+    skills: ["TypeScript", "JavaScript", "React", "Next.js", "CSS", "React Testing Library (RTL)", "Storybook", "Playwright", "Radix UI", "Accessibility (WCAG / a11y)", "CI/CD"],
     link: "https://1password.com/",
     logo: "/1password_logo.png",
   },

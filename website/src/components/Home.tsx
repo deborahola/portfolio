@@ -23,7 +23,7 @@ export default function Home(){
         Welcome to my website!   :&#41;
       </h2>
       <p className="max-w-2xl text-center mx-auto text-gray-400 mb-10 text-lg px-4">
-        Student @ <span className="text-primary font-medium text-[#EAD2AC]"><strong>Georgia Tech</strong></span> (Studying <span className="text-primary font-medium text-[#EAD2AC]"><strong>Computer Science</strong></span>)
+        Senior Student @ <span className="text-primary font-medium text-[#EAD2AC]"><strong>Georgia Tech</strong></span> (Studying <span className="text-primary font-medium text-[#EAD2AC]"><strong>Computer Science</strong></span>)
       </p>
 
       <div className="down-arrow-wrapper pt-10"><span className="down-arrow bounce"><strong>↓</strong></span></div>
